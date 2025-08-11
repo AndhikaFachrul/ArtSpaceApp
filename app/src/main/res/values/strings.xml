@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Art Space App</string>
+
+    <string name="komandan1">Erwin Smith</string>
+    <string name="erwinsmith">Komandan Survey Corps.</string>
+
+    <string name="komandan2">Dot Pixis</string>
+    <string name="dotpixis"> Komandan Garnisun.</string>
+
+    <string name="komandan3">Nile Dok</string>
+    <string name="niledok"> Komandan Polisi Militer.</string>
+
+    <string name="pemimpin">Darius Zackly</string>
+    <string name="dariuszackly">Pemimpin Militer Eldia.</string>
+</resources>
